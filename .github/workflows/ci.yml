@@ -1,0 +1,23 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Train, tune and gate on the example data
+        run: |
+          cd examples
+          intentroute train train.csv --out model.joblib
+          intentroute tune model.joblib val.csv --out policy.ci.json --always-human legal_complaint
+          intentroute report model.joblib policy.ci.json test.csv --md report.ci.md \
+            --min-auto-precision 0.95 --max-sensitive-leaks 0
+          cat report.ci.md >> "$GITHUB_STEP_SUMMARY"
