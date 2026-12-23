@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intentroute"
+version = "0.1.0"
+description = "Support-intent routing with precision-tuned per-intent thresholds and human handoff rules"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = ["scikit-learn>=1.3", "numpy>=1.24", "joblib>=1.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+intentroute = "intentroute.cli:main"
+
+[tool.setuptools]
+packages = ["intentroute"]
