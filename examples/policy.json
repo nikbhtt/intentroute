@@ -1,0 +1,60 @@
+{
+  "format": "intentroute-policy/1",
+  "target_precision": 0.95,
+  "min_margin": 0.15,
+  "always_human": [
+    "legal_complaint"
+  ],
+  "escalation_keywords": [
+    "lawyer",
+    "court",
+    "chargeback",
+    "fraud",
+    "police",
+    "legal notice"
+  ],
+  "thresholds": {
+    "address_change": {
+      "threshold": 0.6219,
+      "val_precision": 1.0,
+      "val_coverage": 1.0,
+      "support": 27
+    },
+    "cancel_subscription": {
+      "threshold": 0.7112,
+      "val_precision": 0.963,
+      "val_coverage": 1.0,
+      "support": 26
+    },
+    "legal_complaint": {
+      "threshold": 0.8385,
+      "val_precision": 1.0,
+      "val_coverage": 0.9615,
+      "support": 26
+    },
+    "order_status": {
+      "threshold": 0.6018,
+      "val_precision": 0.9615,
+      "val_coverage": 1.0,
+      "support": 25
+    },
+    "password_reset": {
+      "threshold": 0.7443,
+      "val_precision": 1.0,
+      "val_coverage": 0.9615,
+      "support": 26
+    },
+    "product_bug": {
+      "threshold": 0.6683,
+      "val_precision": 1.0,
+      "val_coverage": 1.0,
+      "support": 26
+    },
+    "refund_request": {
+      "threshold": 0.4456,
+      "val_precision": 1.0,
+      "val_coverage": 1.0,
+      "support": 27
+    }
+  }
+}

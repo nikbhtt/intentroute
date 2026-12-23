@@ -1,0 +1,184 @@
+text,intent
+"hello team, the reset link you sent has expired!!",password_reset
+pls help - order ZX-1180 says shipped but no movement ?,order_status
+my lawyer will contact you about order ZX-1180 please reply,legal_complaint
+urgent: how do I end my membership,cancel_subscription
+pls help - return the amount for the jacket I sent back last week!!,refund_request
+"pls help - wrong pin code on my order, need to fix the address",address_change
+"hi, I will take this to consumer court if not resolved please reply",legal_complaint
+order #70214 says shipped but no movement ?,order_status
+formal legal notice regarding the kettle I bought ?,legal_complaint
+pls help - cancel my subscription please ?,cancel_subscription
+"hi, where is my order #48213",order_status
+"sir, return the amount for the shoes I sent back last week asap",refund_request
+order #61877 says shipped but no movement,order_status
+"sir, how do I change my password ?",password_reset
+"you leaked my personal data, I want it deleted undre the law ?",legal_complaint
+"hello team, you leaked my personal data, I want it deleted under the law",legal_complaint
+"hello team, hwo do I change my password thanks",password_reset
+"hi, the app crashes when I open the cart ?",product_bug
+"hi, I am raising a chargeback with my bank thanks",legal_complaint
+"hello team, how do I end my membesrhip!!",cancel_subscription
+lcoked out of my account after too many attempts please reply,password_reset
+"sir, wehre is my order #55102 asap",order_status
+"urgent: I no longer need the premium plan, cancel it thanks",cancel_subscription
+"hi, how do I end my membership please reply",cancel_subscription
+"hello team, I want to stop the monthly plan befoer the next charge",cancel_subscription
+"hi, update address before the headphones ships",address_change
+ca nI send order #55102 to my office instead,address_change
+pls help - how long does a refund take for #70214 ?,refund_request
+"hi, I want to stop the monthly plan before the next chrage!!",cancel_subscription
+"hi, this is fraud, I am filing a police complaint",legal_complaint
+the shoes pages hows an error 500,product_bug
+the app crashes when I open the cart thanks,product_bug
+pls help - please do not renew my plan on Sunday ?,cancel_subscription
+"this is fraud, I am filing a police complaint asap",legal_complaint
+pls help - app freezes afte rthe latest update!!,product_bug
+urgent: how do I end my membership thanks,cancel_subscription
+where is my order #55102!!,order_status
+urgent: how long does a refund take for #48213,refund_request
+refund status? I returned the blender on yesterday asap,refund_request
+"hi, locked out of my account after too many attempts please reply",password_reset
+"hi, this is fraud, I am filing a police complaint thanks",legal_complaint
+change the delivery address for ZX-1180 asap,address_change
+"hi, this is fraud, I am filing a police complaint asap",legal_complaint
+"sir, change the delivery address for ZX-1180!!",address_change
+"sir, how long does a refund take for #48213 asap",refund_request
+pls help - I want to stop the monthly plan before the next charge asap,cancel_subscription
+"sir, you leaked my personal data, I want it deleted under the law",legal_complaint
+when will the headphones be delivered,order_status
+pls help - login says invalid crdeentials but I am sure it is right!!,password_reset
+urgent: password reset email neve rarrives,password_reset
+serach results are empty even for phone case ?,product_bug
+"hi, locked out of my account after too many attempts asap",password_reset
+pls help - return the amount for the blender I snet back last week thanks,refund_request
+"hello team, password reset email never arrives!!",password_reset
+I will take this to consumer court if not resolved asap,legal_complaint
+"this is fraud, I am filing a police complaint thanks",legal_complaint
+where is my orde r#48213,order_status
+"sir, refund status? I returned the headphones on Sunday!!",refund_request
+"sir, return the amount for the phone case I setn back last week",refund_request
+"pls help - I no longer need the premium plan, cancel it please reply",cancel_subscription
+urgent: checkout button does nothing on my phone!!,product_bug
+"you leaked my personal data, I want it deleted under the law asap",legal_complaint
+urgent: is my package still coming? ordreed on 12 Dec please reply,order_status
+"sir, update address before the headphonse ships",address_change
+"hello team, turn off auto renewal for my account",cancel_subscription
+urgent: locked out of my account after too many attempts!!,password_reset
+I get a blank screen when I try to pay,product_bug
+"hello team, I am raising a chargeback with my bank please reply",legal_complaint
+pls help - return the amount for the phone case I sent back last week thanks,refund_request
+checkoutb utton does nothing on my phone thanks,product_bug
+pls help - tracking for #55102 has not updated since the 3rd please reply,order_status
+"urgent: you charged me twice, I need the extra payment back ?",refund_request
+"pls help - wrong pin code on my order, need to fix the address",address_change
+"sir, wrong pin code on my order, need to fix the address",address_change
+"hello team, search results are empty even for kettle ?",product_bug
+when will the phone case be delivreed asap,order_status
+"sir, I no longer need the premium plan, cancel it",cancel_subscription
+the app crashes when I open the cart ?,product_bug
+"sir, I can't log in, forgot my passwrod ?",password_reset
+"I moved, please update my shipping address please reply",address_change
+password reset email never arrives please reply,password_reset
+urgent: app freezes after the latest update ?,product_bug
+change the delivery address for #70214!!,address_change
+"hi, please refund my money, the kettle was not what I expected asap",refund_request
+"hello team, cancel my subscription please thanks",cancel_subscription
+"urgent: you charged me twice, I need the extra payment back asap",refund_request
+"sir, I get a blank screen when I try to pay please reply",product_bug
+I want a refun dfor order #61877 ?,refund_request
+password reset email never arrives asap,password_reset
+urgent: how do I end my membership,cancel_subscription
+I am raising a chargeback with my bank,legal_complaint
+pls help - tracking for #70214 has not updated since last Friday!!,order_status
+urgent: app freezes after the latest update!!,product_bug
+how do I change my password,password_reset
+return the amount for the shoes I sent back last week!!,refund_request
+login says invalid credentialsb ut I am sure it is right!!,password_reset
+"hello team, app freezes after the latest update!!",product_bug
+"sir, login says invalid credentiasl but I am sure it is right",password_reset
+"hi, refund status? I returned the shoes on yesterday",refund_request
+can I send order #61877 to my office intsead ?,address_change
+"hello team, tracking for AB-3391 has not updated since Sunday!!",order_status
+the headphones page shows an error 500,product_bug
+checkout button does nothing on m yphone thanks,product_bug
+please do not renew my plan on 12 Dec please reply,cancel_subscription
+pls help - update address before the kettle ships!!,address_change
+"wrong pin code on my order, need to fix the address",address_change
+pls help - return the amount for the jacket I sent back last week,refund_request
+"hi, order #70214 says shippe dbut no movement ?",order_status
+"hi, tracking for #70214 has not updated since last Friday please reply",order_status
+"sir, return the amount for the phone case I sent back last week asap",refund_request
+"sir, whree is my order #70214 ?",order_status
+"hello team, I can't log in, forgot my password thanks",password_reset
+"sir, I will take this to consumer court fi not resolved ?",legal_complaint
+"hello team, is my package still coming? ordered on yesterday thanks",order_status
+pls help - how do I end my membership,cancel_subscription
+"hello team, you charged me twice, I need the extra payment back please reply",refund_request
+order AB-3391 says shipped but no mvoement ?,order_status
+"hello team, the kettle page shows an error 500 thanks",product_bug
+"hi, please refund my money, the jacket was not what I expected please reply",refund_request
+"hello team, locked out of my account after too many attempts ?",password_reset
+"sir, cancel my subscription please",cancel_subscription
+checkout button does nothing on my phone,product_bug
+"I moved, please update my shipping address asap",address_change
+"hi, I no longer need the premium plan, cancel it",cancel_subscription
+"sir, change the delivery address for #55102",address_change
+"sir, login says invalid credentials but I am sure it isr ight!!",password_reset
+I will take this to consumer court if not resolved,legal_complaint
+"sir, please refund my money, the jacket was not what I expected thanks",refund_request
+"sir, cancel my subscription please!!",cancel_subscription
+"sir, how long does a refund take for #61877 asap",refund_request
+update address before the phone case ships thanks,address_change
+"hello team, you leaked my personal data, I want it deleted udner the law",legal_complaint
+urgent: login says invalid credentials but I am sure it is right please reply,password_reset
+I a mraising a chargeback with my bank please reply,legal_complaint
+pls help - when will the blender be delivered!!,order_status
+search results are empty even for headphones please reply,product_bug
+"hi, order ZX-1180 says shipped but no movement please reply",order_status
+how do I end my membership please reply,cancel_subscription
+"hi, refund sttaus? I returned the phone case on the 3rd asap",refund_request
+pls help - how do I change my password,password_reset
+"hello team, change the delivery address for AB-3391 asap",address_change
+how do I change my password,password_reset
+"wrong pin code on my order, need to fix the address",address_change
+pls help - deliver AB-3391 to a different city please ?,address_change
+"hi, you charged me twice, I need the extra payment back asap",refund_request
+I am raising a chargeback with my bank,legal_complaint
+formal legal notice regarding the ekttle I bought,legal_complaint
+pls help - how do I end my membership,cancel_subscription
+the app crashes when I open the cart please reply,product_bug
+urgent: is my package still coming? ordered on last Friday,order_status
+"hello team, the shoes page shows an error 500 please reply",product_bug
+the reset link you sent has expired!!,password_reset
+pls help - change the delivery address for BA-3391 asap,address_change
+"I can't log in, forgot my password please reply",password_reset
+password reset email never arrives,password_reset
+deliver #48213 to a different city please thanks,address_change
+"hi, change the delivery address for ZX-1180",address_change
+"I no longer need the premium plan, cancel it please reply",cancel_subscription
+"urgent: wrong pin code on my order, need to fix the address thanks",address_change
+"hi, where is my order ZX-1180 thanks",order_status
+search results are empty eevn for shoes ?,product_bug
+where is my order #70214!!,order_status
+"you charged me twice, I need the extra payment back ?",refund_request
+"sir, is my package still coming? ordered on Monday thanks",order_status
+I want to stop the monthly plan before the next charge ?,cancel_subscription
+order AB-3391 says shipped but no movement thanks,order_status
+"hello team, formal legal notice regarding the headphones I bought asap",legal_complaint
+"hello team, app freezes after teh latest update",product_bug
+"hi, I no longer need the premium plan, cancel it please reply",cancel_subscription
+deliver AB-3391 to a different city please,address_change
+"hi, checkout button does nothing on my phone",product_bug
+"this is fraud, I am filing a police complaint thanks",legal_complaint
+I will take this to consumer court if not resolved asap,legal_complaint
+urgent: app freezes after the latest update please reply,product_bug
+can I send order #70214 to my office instead thanks,address_change
+cancel my plan and refund the last charge,cancel_subscription
+"where is my refund, I will go to court",legal_complaint
+"update my address, the app keeps crashing",address_change
+app crashed during payment and now I was charged twice,refund_request
+order never arrived so I want my money back,refund_request
+tracking page gives error 500,product_bug
+cannot log in to cancel my subscription,password_reset
+change address or just cancel the order,address_change
